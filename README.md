@@ -4,6 +4,8 @@ The official Elixir client SDK for [EventSourcingDB](https://www.eventfoundation
 
 The complete documentation of this client SDK, including preconditions, EventQL, observing events, handling errors, Testcontainers, and upgrading, is available at **[https://www.eventfoundation.io/docs/eventsourcingdb/sdks/elixir](https://www.eventfoundation.io/docs/eventsourcingdb/sdks/elixir)**.
 
+To hear about updates and security vulnerabilities, subscribe to the [EventSourcingDB Newsletter](https://www.eventfoundation.io/products/eventsourcingdb/newsletter).
+
 ## Getting Started
 
 The package can be installed by adding `eventsourcingdb` to your list of dependencies in `mix.exs`:
