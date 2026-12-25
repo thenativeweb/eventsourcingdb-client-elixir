@@ -13,7 +13,7 @@ The package can be installed by adding `eventsourcingdb` to your list of depende
 ```elixir
 def deps do
   [
-    {:eventsourcingdb, "~> 2.5.3"}
+    {:eventsourcingdb, "~> 2.5.4"}
   ]
 end
 ```
